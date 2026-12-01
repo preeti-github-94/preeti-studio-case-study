@@ -11,6 +11,7 @@ Preeti Studio is a local prototype for preparing avatar videos from a portrait a
 | Requirement | Case study |
 |---|---|
 | 01 · Shared render pipeline | [Architecture, checks and results](phase-1-requirement-01.md) |
+| 02 · Pull-request verification | [CI workflow and render regression checks](phase-1-requirement-02.md) |
 
 This portfolio contains original diagrams and engineering write-ups. The application repository is private.
 
