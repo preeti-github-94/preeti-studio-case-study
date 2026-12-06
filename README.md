@@ -15,6 +15,7 @@ Preeti Studio is a local prototype for preparing avatar videos from a portrait a
 | 03 · First two PreetiVA releases | [SadTalker and EchoMimicV3-Flash](phase-1-requirement-03.md) |
 | 04 · Natural hand gestures | [Wan 2.2 motion-transfer trials](phase-1-requirement-04.md) |
 | 05 · Full-body performance | [Obsidian workflow and verification](phase-1-requirement-05.md) |
+| 06 · Gesture refinement | [Finger transitions and reproducible replay](phase-1-requirement-06.md) |
 
 This portfolio contains original diagrams and engineering write-ups. The application repository is private.
 
