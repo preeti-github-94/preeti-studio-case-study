@@ -16,6 +16,7 @@ Preeti Studio is a local prototype for preparing avatar videos from a portrait a
 | 04 · Natural hand gestures | [Wan 2.2 motion-transfer trials](phase-1-requirement-04.md) |
 | 05 · Full-body performance | [Obsidian workflow and verification](phase-1-requirement-05.md) |
 | 06 · Gesture refinement | [Finger transitions and reproducible replay](phase-1-requirement-06.md) |
+| 07 · Reusable script-to-audio | [Local narration and sample-accurate timing](phase-1-requirement-07.md) |
 
 This portfolio contains original diagrams and engineering write-ups. The application repository is private.
 
